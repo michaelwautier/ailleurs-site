@@ -28,7 +28,7 @@ Premium booking site for four small themed holiday houses (max ~40 m² each, ter
 
 ## Conventions
 
-- All code, identifiers, file names and comments in English. UI copy in French.
+- UI copy in French.
 - Stay facts, prices, addresses, travel times and contact details in `src/data/houses.ts` are plausible dummy values (Saint-Leu, airport Roland-Garros) — they must be validated before going live.
 - Booking form is front-end only for now (TODO: connect to a booking engine / channel manager).
 - AI-generated images are mood images only; real photos must replace them before going live.
